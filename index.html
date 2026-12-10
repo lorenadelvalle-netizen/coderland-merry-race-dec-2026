@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>CODERLAND MERRY RACE</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="480" height="270"></canvas></div>
+<input id="nameInput" maxlength="16" autocomplete="off" spellcheck="false">
+<div id="errMsg"></div>
+
+<script src="/socket.io/socket.io.js"></script>
+
+<!-- El ORDEN importa: todos comparten el mismo scope global -->
+<!-- config -->
+<script src="js/config/constants.js"></script>
+<script src="js/config/themes.js"></script>
+<script src="js/config/levels.js"></script>
+<!-- core -->
+<script src="js/core/utils.js"></script>
+<script src="js/core/save.js"></script>
+<script src="js/core/i18n.js"></script>
+<script src="js/core/audio.js"></script>
+<script src="js/core/music.js"></script>
+<script src="js/core/input.js"></script>
+<script src="js/core/font.js"></script>
+<script src="js/core/screens.js"></script>
+<!-- art -->
+<script src="js/art/primitives.js"></script>
+<script src="js/art/background.js"></script>
+<script src="js/art/elf.js"></script>
+<script src="js/art/world.js"></script>
+<script src="js/art/town.js"></script>
+<script src="js/art/ui.js"></script>
+<!-- game logic -->
+<script src="js/game/levelGen.js"></script>
+<script src="js/game/physics.js"></script>
+<script src="js/game/player.js"></script>
+<script src="js/game/snowballs.js"></script>
+<script src="js/game/bots.js"></script>
+<script src="js/game/race.js"></script>
+<!-- screens -->
+<script src="js/screens/name.js"></script>
+<script src="js/screens/custom.js"></script>
+<script src="js/screens/levels.js"></script>
+<script src="js/screens/lobby.js"></script>
+<script src="js/screens/raceView.js"></script>
+<script src="js/screens/results.js"></script>
+<script src="js/screens/settings.js"></script>
+<script src="js/screens/ranking.js"></script>
+<script src="js/screens/instructions.js"></script>
+<!-- net + arranque (siempre al final) -->
+<script src="js/net/network.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
